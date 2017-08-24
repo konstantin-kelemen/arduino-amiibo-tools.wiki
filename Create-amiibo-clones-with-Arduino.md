@@ -1,5 +1,3 @@
-# Create amiibo clones with Arduino
-
 Probably the cheapest way of making amiibo clones.
 
 Amiibos are the NFC-enabled figurines and cards manufactured by Nintendo. There is a lot of games for Wii U and Nintendo 3DS which use amiibo in a number of ways. [Learn more about amiibo on Nintendo site](http://www.nintendo.com/amiibo/what-is-amiibo)
