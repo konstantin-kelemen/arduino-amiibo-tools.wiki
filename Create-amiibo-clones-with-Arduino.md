@@ -91,7 +91,7 @@ Sources:
 
 # Buying Guide
 
-## Arduino Ultimate Bundle
+### Arduino Ultimate Bundle
 ![](https://games.kel.mn/wp-content/uploads/2017/01/arduino-ultimate-kit-e1492372352893.jpg)
 
 Comes with all the devices needed plus a few extras for your future projects!
@@ -100,7 +100,7 @@ Comes with all the devices needed plus a few extras for your future projects!
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$45.11](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2FAdeept-RFID-Starter-Leaning-Kit-for-Arduino-UNO-R3-with-Guide-Book-Processing-%2F231677303113%3Fhash%3Ditem35f10b1949%3Ag%3AkxEAAOSwTapV4rAVH)
 
-## Arduino with NFC module combo
+### Arduino with NFC module combo
 ![](https://games.kel.mn/wp-content/uploads/2017/01/Arduino-and-shield-bundle-e1492372593366.jpg)
 
 All the needed devices in one convenient bundle
@@ -109,7 +109,7 @@ All the needed devices in one convenient bundle
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$15.99](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2FFreenove-RFID-Kit-for-Arduino-Uno-R3-Detailed-Tutorial-IC-Card-Reader-Writer-%2F301999862446%3Fhash%3Ditem46509832ae%3Ag%3AxUgAAOSwkl5Xc4bQ)
 
-## Arduino Uno
+### Arduino Uno
 ![](https://games.kel.mn/wp-content/uploads/2017/04/arduino-uno-r3.jpg)
 
 Latest revision, USB cable included
@@ -118,7 +118,7 @@ Latest revision, USB cable included
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$4.48](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2FArduino-Genuino-UNO-R3-Compatible-ATmega328P-ATmeg-a16U2-with-USB-cable-%2F381610506954%3Fhash%3Ditem58d9c23aca%3Ag%3AkQQAAOSw8LJXHD1w)
 
-## NFC module
+### NFC module
 ![](https://games.kel.mn/wp-content/uploads/2017/04/nfs-module-e1491994910508.jpg)
 
 Reads and writes NFC tags
@@ -127,7 +127,7 @@ Reads and writes NFC tags
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$2.27](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2Ffor-Arduino-M5-RC522-MFRC-522-RFID-Radiofrequency-NEW-Inducing-Reader-Sensor-%2F252386514224%3Fhash%3Ditem3ac3689530%3Ag%3AaJgAAOSwHJhXM3ib)
 
-## Wires
+### Wires
 ![](https://games.kel.mn/wp-content/uploads/2017/04/arduino-wires-e1492000084596.jpg)</div>
 
 Conveniently connect Arduino with NFC module
@@ -136,7 +136,7 @@ Conveniently connect Arduino with NFC module
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$2.80](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2F120pcs-20cm-2-54mm-Male-Female-Jumper-Wire-Dupont-Cable-for-Arduino-3-Models-%2F272205683660%3Fhash%3Ditem3f60b91bcc%3Ag%3AqXsAAOSwsN9XCH-H)
 
-## 10 NTAG215 NFC tags
+### 10 NTAG215 NFC tags
 ![](https://games.kel.mn/wp-content/uploads/2017/01/Tags10.jpg)
 
 Just enough to start
@@ -145,7 +145,7 @@ Just enough to start
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$6.57](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2F100-x-NTAG215-Amiibo-NFC-Card-Blank-Written-For-Nintendo-Switch-NS-Play-Gift-CA-%2F322509106665)
 
-## 20 NTAG215 NFC tags
+### 20 NTAG215 NFC tags
 ![](https://games.kel.mn/wp-content/uploads/2017/01/Tags20.jpg)
 
 If you don't want to run out of tags too soon
@@ -154,7 +154,7 @@ If you don't want to run out of tags too soon
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$13.03](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2F100-x-NTAG215-Amiibo-NFC-Card-Blank-Written-For-Nintendo-Switch-NS-Play-Gift-CA-%2F322509106665)
 
-## 50 NTAG215 NFC tags
+### 50 NTAG215 NFC tags
 ![](https://games.kel.mn/wp-content/uploads/2017/01/Tags50.jpg)
 
 A fair amount of blank tags
@@ -163,7 +163,7 @@ A fair amount of blank tags
 
 ![ebay](https://games.kel.mn/wp-content/uploads/2017/04/ebay_logo-e1491998365806.png) [$32.43](https://rover.ebay.com/rover/1/711-53200-19255-0/1?ff3=4&toolid=11800&pub=5575281919&campid=5338058367&mpre=http%3A%2F%2Fwww.ebay.com%2Fitm%2F100-x-NTAG215-Amiibo-NFC-Card-Blank-Written-For-Nintendo-Switch-NS-Play-Gift-CA-%2F322509106665)
 
-## 100 NTAG215 NFC tags
+### 100 NTAG215 NFC tags
 ![](https://games.kel.mn/wp-content/uploads/2017/01/Tags100.jpg)
 
 That's a lot of amiibos!
